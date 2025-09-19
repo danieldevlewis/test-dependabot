@@ -1,0 +1,21 @@
+{
+  "name": "@test/test-dependabot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "workspaces": [
+    "packages/*"
+  ],
+  "dependencies": {
+    "@test/a": "^1.0.0",
+    "@test/b": "^1.0.0",
+    "eslint": "^9.9.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  }
+}
