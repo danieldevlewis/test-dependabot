@@ -9,6 +9,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "eslint": "^9.9.1"
+    "eslint": "^9.38.0"
   }
 }
